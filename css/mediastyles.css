@@ -1,0 +1,154 @@
+/* md: ≥768px */
+@media (min-width: 768px) {
+  /* Your styles here */
+/* page 4 */
+
+.menu{
+  width: 49%;
+}
+
+.menuus{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+/* page 2 */
+
+section.chef .container{
+  display: flex;
+  flex-wrap: wrap;
+}
+
+section.chef .container .card {
+  width: 40%;
+}
+  
+}
+
+/* lg: ≥1024px */
+@media (min-width: 1024px) {
+  /* Your styles here */
+
+  /* page1 */
+  .nav-list ul li{
+   display: inline-block;
+  }
+
+  .nav-list ul{
+    margin-top: 10px;
+  } 
+
+  #navbar .container {
+    display: flex;
+    text-align: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  #navbar{
+    padding: 20px;
+  }
+
+  #hero .container{
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .hero-content{
+    text-align: start;
+  }
+
+  .hero-img{
+    margin-top: 20px;
+  }
+
+  .hero-img img{
+    width: 450px;
+  }
+
+  .hero-content{
+    align-self: center;
+  }
+
+  .hero-img img{
+    align-self: flex-start;
+  }
+
+  .watch-book {
+    justify-content: start;
+  }
+
+  /* page 2 */
+
+  section.chef .container{
+    display: flex;
+    flex-wrap: wrap;
+  align-items: center;
+  }
+
+  section.chef .container .card {
+    width: 30%;
+  }
+
+  /* page 3 */
+
+  .page3 .container{
+    display: flex;
+  }
+
+  /* page 4 */
+
+  .menu{
+    width: 49%;
+  }
+
+  .menuus{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .parent-inputs{
+    display: flex;
+    justify-content: space-between;
+  }
+
+  #wid-inp{
+    width: 49%;
+  }
+
+  /* footer */
+
+  .continer{
+    flex-direction: row;
+  }
+
+  .footer-1{
+    width: 25%;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .footer-2{
+    width: 50%;
+    padding-left: 20px;
+  }
+  .footer-3{
+    width: 25%;
+    padding-left: 20px;
+  }
+
+  #icon-social{
+    margin-left: 50px;
+    font-size: large;
+  }
+  
+  #icon-social-{
+    font-size: large;
+  }
+
+
+}
+
+

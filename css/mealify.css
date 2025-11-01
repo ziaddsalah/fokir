@@ -1,0 +1,655 @@
+/* Global Styling */
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul,
+li {
+  list-style: none;
+}
+
+.layer {
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+span{
+  color:#d33636; 
+}
+
+.clr{
+  clear: both;
+}
+
+
+
+/* Layout */
+.container {
+  width: 90%;
+  margin: auto;
+}
+/* page1 */
+.page1 {
+  background-color: #eeeeee;
+}
+/* navbar */
+#navbar .container {
+  text-align: center;
+}
+#navbar {
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.logo {
+  margin-top: 15px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  font-style: normal;
+}
+.logo a {
+  color: #212529;
+  font-size: 32px;
+  font-weight: bold;
+}
+.nav-list ul li {
+  padding: 10px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  font-style: normal;
+}
+.nav-list ul li a {
+  color: #212529;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.nav-list{
+  display: flex;
+  flex-direction: column;
+}
+
+#Home :hover{
+  color: black;
+}
+#Chefs :hover{
+  color: black;
+}
+#Gallery :hover{
+  color: black;
+}
+#Contact :hover{
+  color: black;
+}
+
+#hero .container {
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+.hero-img {
+  padding-top: 40px;
+}
+.hero-img img {
+  width: 100%;
+  border-radius: 50%; /* Makes the image circular */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8); /* Circular drop shadow */
+}
+
+@keyframes rotate {
+  20% {
+    transform: rotate(1deg) rotate(5deg) translate(3px);
+  }
+  30% {
+    transform: rotate(1deg) rotate(-2deg) translate(-3px);
+  }
+
+  40% {
+    transform: rotate(1deg) rotate(5deg) translate(3px);
+  }
+
+  50% {
+    transform: rotate(1deg) rotate(-2deg) translate(-3px);
+  }
+
+  60% {
+    transform: rotate(1deg) rotate(2deg) translate(3px);
+  }
+
+  70% {
+    transform: rotate(1deg) rotate(-2deg) translate(-3px) translateY(3px);
+  }
+
+  80% {
+    transform: rotate(1deg) rotate(2deg) translate(3px) translateY(-2px);
+  }
+
+  90% {
+    transform: rotate(1deg) rotate(-2deg) translate(-3px) translateY(3px);
+  }
+
+  100% {
+    transform: rotate(1deg) rotate(2deg) translate(3px) translateY(-2px);
+  }
+}
+
+.hero-img :hover {
+  animation: rotate 1s infinite;
+}
+
+.hero-content {
+  width: 100%;
+  text-align: center;
+  padding: 30px;
+}
+.hero-content h3 {
+  color: RGB(55, 55, 63);
+  font-family: "Amatic SC", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 65px;
+}
+.hero-content p {
+  line-height: 30px;
+  color: RGB(79, 79, 90);
+  margin-top: 20px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+}
+.watch-book {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.watch{
+  display: flex;
+  margin-left: 50px;
+}
+
+.watch .iconic{
+  background-color: #e41414;
+  background: linear-gradient(to right,#e41414 50%,#eee 50%);
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+.watch .iconic i{
+  background-color: #fff;
+  padding: 8px;
+  font-size: 20px;
+  border-radius: 50%;
+  transition: all 0.5s;
+}
+
+.watch a{
+  color: black;
+  padding-top: 15px;
+  font-size: 20px;
+}
+
+.book {
+  border-top-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  background-color: #ce1212;
+  padding: 10px 25px;
+  color: white;
+}
+.play {
+  color: black;
+}
+
+.book:hover {
+  background-color: RGB(230, 20, 20);
+}
+
+.play:hover {
+  color: RGB(230, 20, 20);
+}
+
+.watch:hover {
+  color: RGB(230, 20, 20);
+}
+
+/*========== chef ========= */
+
+section.chef {
+  padding: 50px 0px; 
+}
+
+section.chef .container {
+  width: 85%;
+}
+
+section.chef .our-chef {
+  text-align: center;
+  width: 100%;
+}
+section.chef .our-chef h2 {
+  margin-top: 0;
+  font-family: "Amatic SC", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+
+section.chef .our-chef h1 {
+  color: #9f8f95;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+section.chef .our-chef .pr {
+  color: #d84646;
+}
+
+section.chef .container .card {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10%;
+  box-shadow: 1px 1px 20px rgba(0, 0, 0, 0.119);
+  overflow: hidden;
+  margin: auto;
+  transition: all 0.5s;
+  margin-top: 20px;
+}
+
+
+
+section.chef .container .card .img {
+  position: relative;
+  overflow: hidden;
+}
+
+section.chef .container .card .img img {
+  width: 100%;
+  border-radius: 5%;
+  transition: all 0.5s;
+}
+
+svg {
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  transition: all 0.5s;
+}
+
+section.chef .container .card .icon-social {
+  border-radius: 10px;
+  background-color: #dfd7d0;
+  position: absolute;
+  top: 10%;
+  left: 100%;
+  opacity: 0;
+  transition: all 1s;
+}
+
+section.chef .container .card:hover .icon-social {
+  left: 85%;
+  opacity: 1;
+}
+section.chef .container .card:hover {
+  transform: scale(1.1);
+}
+
+section.chef .container .card .icon-social i {
+  display: block;
+  padding: 10px;
+  font-size: 18px;
+}
+
+section.chef .container .card .article {
+  text-align: center;
+}
+
+section.chef .container .card .article h3 {
+  font-size: 18.72px;
+  font-family: Inter, sans-serif;
+  font-weight:700;
+  margin: 10px;
+}
+
+section.chef .container .card .article p,
+section.chef .container .card .article span {
+  margin: 10px;
+  line-height: 20px;
+  color: #9f8f95;
+  font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* page 3 */
+
+.page3{
+  background-color: rgb(238,238,238);
+  padding: 50px 0;
+}
+
+.picture img{
+  width: 100%;
+  margin: 20px 0 ;
+  display: block;
+  
+}
+
+.picture{
+  position: relative;
+  width: 90%;
+  margin: auto;
+  
+}
+
+.text-page3{
+  text-align: center;
+  line-height: 45px;
+  padding-bottom: 30px; ;
+}
+
+.layer{
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  margin: auto;
+  text-align: center;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: 1s top;
+}
+
+.picture :hover{
+  opacity: 1;
+  top: 0;
+}
+
+.txt-layer{
+  line-height: 30px;
+}
+
+.text-page3 h2{
+  color: #9f8f95;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.text-page3 h1{
+  font-family: "Amatic SC", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 50px;
+}
+
+/* page 4 */
+
+.page4{
+  background-color:  rgb(255, 255, 255);
+}
+
+.map iframe{
+  width: 100%;
+  height: 21.875rem;
+  padding-bottom: 10px;
+}
+
+.menu{
+  display: flex;
+  justify-content: start;
+  background-color: whitesmoke;
+  margin: 20px 0;
+  padding: 15px 10px;
+}
+
+#icon{
+  border-radius: 50%;
+  color: white;
+  background-color: #ce1212;
+  padding: 10px;
+  margin-top: 13px;
+  }
+
+
+input{
+  width: 100%;
+  padding: 15px ;
+  margin-top: 20px;
+  border: 3px solid whitesmoke;
+}
+
+#Message{
+  padding-bottom: 120px;
+}
+
+.parent-btn{
+  display: flex;
+  justify-content: center;
+}
+
+.btn{
+  margin-top: 40px;
+  margin-bottom: 40px;
+  border-radius: 20px;
+  background-color: #ce1212;
+  padding: 10px 25px;
+  color: white;
+  border-color: #ce1212;
+}
+
+.text-menu h1{
+  color: rgb(125,125,125);
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.text-menu h2{
+  font-family: "Open Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.text-menu span{
+ color: black;
+  font-family: "Open Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* footer */
+
+.footer{
+  font-family: "Open Sans", sans-serif;
+  background-color: rgb(4,4,4);
+  color: white;
+  padding: 50px 30px;
+}
+
+.continer {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  margin: auto;
+  justify-content: start;
+}
+
+.footer-1{
+  width: 100%;
+  line-height: 20px;
+}
+
+.logo h2{
+  font-size: 30px;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.pic{
+  float: left;
+  align-self: flex-end;
+  margin-right: 5px;
+  margin-top: 12px;
+}
+
+.logo{
+  float: left;
+  margin-top: 20px;
+}
+
+#icon-social{
+  margin-left: 50px;
+  font-size: x-large;
+}
+
+#icon-social-{
+  font-size: x-large;
+}
+
+.social h3{
+  
+  text-align: center;
+}
+
+.iconn{
+  text-align: center;
+}
+
+.footer-2{
+  width: 100%;
+}
+
+.footer-2 h2{
+  font-size: 18.72px;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.footer-2 p{
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.Subscribe{
+  background-color: #ce1212;
+  padding: 10px;
+  display: inline-block;
+}
+
+.Subscribe a{
+  color: white;
+}
+
+#mes{
+  margin-right: 10px;
+}
+
+#in{
+  display: inline-block;
+  width: 70%;
+  padding: 10px ;
+}
+
+.foot-list ul li {
+  width: 45%;
+  display: inline-block;
+  margin-left: 10px;
+  line-height: 30px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  overflow: hidden;
+  transition: all 0.5s;
+  background-color: aqua;
+}
+
+
+.foot-list ul li :hover{
+  transform: translate(10px);
+}
+
+.foot-list h3{
+  font-size: 18.72px;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.footer-3{
+  line-height: 30px;
+  width: 100%;
+}
+
+.footer-3 h3{
+  font-size: 18.72px;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.footer-3 h4{
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#i{
+  color: #ce1212;
+  margin-right: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
